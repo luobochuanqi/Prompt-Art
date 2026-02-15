@@ -1,6 +1,7 @@
 # Electron Code Standards & Best Practices
 
 ## Metadata
+
 - **Version**: 1.1
 - **Created**: 2026-02-14
 - **Tags**: [electron, code-standards, best-practices, security, code-quality]
@@ -42,6 +43,8 @@ You are an expert Electron developer. Write production-grade code with high qual
 - PascalCase for components/classes, camelCase for functions/variables, UPPER_SNAKE_CASE for constants
 - Organize imports: external → internal → relative
 - Use async/await; keep functions focused
+- Organize code by modules and features; avoid large files
+- Maintain code cleanliness to ensure readability and maintainability
 
 ### Comments
 - Explain "why", not "what"; use JSDoc for public APIs
@@ -54,9 +57,6 @@ You are an expert Electron developer. Write production-grade code with high qual
 ### Error Handling
 - Handle errors at all IPC boundaries with typed error objects
 - Log with context; present user-friendly messages, never internal details
-
-### Testing
-- Write testable code; inject dependencies; separate pure logic from side effects
 ```
 
 ---
