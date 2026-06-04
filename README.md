@@ -1,4 +1,4 @@
-# Prompt Art
+# Prompt Art (已弃用)
 
 高质量 Prompt 模板与代码规范集合，用于 AI 辅助开发场景。
 
